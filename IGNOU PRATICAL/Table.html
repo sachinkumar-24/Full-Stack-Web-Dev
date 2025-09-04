@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight table</title>
+    <style>
+        table,tr,td{
+            border: 1px solid black;
+            text-align: center;
+            padding: 10px;
+            border-collapse:collapse
+        }
+       
+    </style>
+</head>
+<body>
+    <h2>Flight schedule from Delhi to Goa</h2>
+    <table>
+        <tr>
+            <td>Flight.No</td>
+            <td>Department Time <br> form Delhi</td>
+            <td>Arrival Time <br> in Goa</td>
+            <td>Fare</td>
+        </tr>
+        <tr>
+            <td>fI02241</td>
+            <td>8:30am</td>
+            <td>10:00am</td>
+            <td>₹2500</td>
+        </tr>
+         <tr>
+        <td>6E305</td>
+        <td>09:30 AM</td>
+        <td>11:45 AM</td>
+        <td>₹4,800</td>
+    </tr>
+    <tr>
+        <td>UK709</td>
+        <td>12:00 PM</td>
+        <td>02:20 PM</td>
+        <td>₹5,500</td>
+    </tr>
+    <tr>
+        <td>SG404</td>
+        <td>03:45 PM</td>
+        <td>06:00 PM</td>
+        <td>₹4,950</td>
+    </tr>
+    <tr>
+        <td>G8-231</td>
+        <td>07:15 PM</td>
+        <td>09:30 PM</td>
+        <td>₹5,100</td>
+    </tr>
+    </table>
+    
+
+
+
+
+      <!-- 2 Write a JavaScript code/VB Script code to prompt for an input string and 
+returns a substring of the given string.  -->
+
+
+<!-- <script>
+    var text = prompt("Enter a string:");
+    var part = text.substring(0, 5);
+    alert("Substring (first 5 characters): " + part);
+</script> -->
+
+
+
+<!-- 3.Write a JavaScript NB Script code to create a pull down menu box -->
+
+
+<h2>Select Your Favorite Fruit</h2>
+
+<!-- Dropdown menu -->
+<select id="fruitMenu" onchange="showSelection()">
+    <option value="">--Select--</option>
+    <option value="Apple">Apple</option>
+    <option value="Banana">Banana</option>
+    <option value="Mango">Mango</option>
+    <option value="Orange">Orange</option>
+</select>
+
+<p id="result"></p>
+
+<script>
+function showSelection() {
+    var selected = document.getElementById("fruitMenu").value;
+    document.getElementById("result").innerText = "You selected: " + selected;
+}
+</script>
+
+
+
+</body>
+</html>

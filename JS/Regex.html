@@ -1,0 +1,74 @@
+//form validation
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+<form onsubmit="return validateForm()">
+  <input type="text" id="name" placeholder="Full Name" required /><br/>
+  <input type="text" id="email" placeholder="Email" required /><br/>
+  <input type="text" id="phone" placeholder="Phone Number" required /><br/>
+  <input type="password" id="password" placeholder="Password" required /><br/>
+  <input type="password" id="confirmPassword" placeholder="Confirm Password" required /><br/>
+  <input type="number" id="age" placeholder="Age" required /><br/>
+  <p id="error" style="color:red;"></p>
+  <input type="submit" value="Register" />
+</form>
+
+<script>
+function validateForm() {
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const password = document.getElementById("password").value;
+  const confirmPassword = document.getElementById("confirmPassword").value;
+  const age = document.getElementById("age").value.trim();
+  const error = document.getElementById("error");
+
+  const nameRegex = /^[A-Za-z\s]+$/;
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  const phoneRegex = /^[0-9]{10}$/;
+  const passwordRegex = /^(?=.[A-Za-z])(?=.\d)[A-Za-z\d]{8,}$/;
+
+  if (!nameRegex.test(name)) {
+    error.innerText = "Name must contain only letters.";
+    return false;
+  }
+
+  if (!emailRegex.test(email)) {
+    error.innerText = "Enter a valid email address.";
+    return false;
+  }
+
+  if (!phoneRegex.test(phone)) {
+    error.innerText = "Phone number must be exactly 10 digits.";
+    return false;
+  }
+
+  if (!passwordRegex.test(password)) {
+    error.innerText = "Password must be at least 8 characters with a number.";
+    return false;
+  }
+
+  if (password !== confirmPassword) {
+    error.innerText = "Passwords do not match.";
+    return false;
+  }
+
+  const ageNum = parseInt(age);
+  if (isNaN(ageNum) || ageNum < 18 || ageNum > 60) {
+    error.innerText = "Age must be between 18 and 60.";
+    return false;
+  }
+
+  error.innerText = "";
+  alert("Form is valid and submitted!");
+  return true;
+}
+</script>  
+</body>
+</html>

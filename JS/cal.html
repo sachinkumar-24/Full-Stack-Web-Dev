@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+     <style>
+        body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 300px;
+    background-color: #333;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.display {
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: right;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.previous-operand {
+    min-height: 20px;
+    font-size: 1rem;
+    color: #666;
+}
+
+.current-operand {
+    min-height: 32px;
+    font-size: 2rem;
+}
+
+button {
+    width: 60px;
+    height: 60px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    background-color: #666;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #777;
+}
+
+button:active {
+    background-color: #555;
+}
+
+button[data-action="operation"] {
+    background-color: #ff9500;
+}
+
+button[data-action="operation"]:hover {
+    background-color: #ffaa33;
+}
+
+button[data-action="operation"]:active {
+    background-color: #cc7700;
+}
+
+.span-two {
+    width: 130px;
+}
+
+button[data-action="clear"] {
+    background-color: #ff3b30;
+}
+
+button[data-action="clear"]:hover {
+    background-color: #ff5e54;
+}
+
+button[data-action="delete"] {
+    background-color: #555;
+}
+     </style>
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <div class="previous-operand"></div>
+            <div class="current-operand">0</div>
+        </div>
+        <button class="span-two" data-action="clear">AC</button>
+        <button data-action="delete">DEL</button>
+        <button data-action="operation">÷</button>
+        <button data-number>1</button>
+        <button data-number>2</button>
+        <button data-number>3</button>
+        <button data-action="operation">×</button>
+        <button data-number>4</button>
+        <button data-number>5</button>
+        <button data-number>6</button>
+        <button data-action="operation">+</button>
+        <button data-number>7</button>
+        <button data-number>8</button>
+        <button data-number>9</button>
+        <button data-action="operation">-</button>
+        <button data-number>.</button>
+        <button data-number>0</button>
+        <button class="span-two" data-action="calculate">=</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

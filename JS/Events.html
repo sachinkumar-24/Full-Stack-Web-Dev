@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      body{
+        width: 250px;
+        height: 300px;
+        border: 2px solid black;
+        
+      }
+      #colorbox{
+    
+        margin-left: 50px;
+      }
+      #submit{
+        margin-left: 70px;
+        margin-top: 10px;
+           
+      }
+      #keyboard{
+        margin-left: 35px;
+
+
+      }
+      #nameInput{
+        margin-left: 35px;
+
+      }
+      button{
+        margin-left: 70px;
+       
+      }
+    </style>
+</head>
+<body>
+    
+
+    <button id="submit">Submit</button> <br><br>
+    <div id="colorbox" style="background-color: blue; width: 100px; height: 100px; border-radius: 30px;"></div> <br>
+      <input type="text" id="keyboard" name="" id="" placeholder="Type somehting"> <br> <br>
+
+      <Form id="myform">
+        <input type="text" id="nameInput" placeholder="Type Your Name"> <br><br>
+        <button type="submit">Submit</button>
+      </Form>
+      
+      <p id="output"></p>
+
+    
+     
+
+      <script>
+
+
+//these are the events , please try all-
+// mouseover, click, dblclick, load,blur, mouseout, keydown,keyup, input, chnage, focus, submit
+
+         //click event
+        document.getElementById("submit").addEventListener('click',function(){
+         alert("button clicked")
+        })
+
+        // mouseover
+        document.getElementById("colorbox").addEventListener('mouseover',function(){
+          this.style.backgroundColor="yellow"
+        })
+
+        // keydown
+        document.getElementById("keyboard").addEventListener('keydown',function(e){
+          document.getElementById("output").innerHTML="You pressed "+" "+e.key;
+        })
+
+        // submit
+
+        document.getElementById("myform").addEventListener("submit",function(e){
+         e.preventDefault()
+         const name=document.getElementById("nameInput").value
+         document.getElementById("output").innerHTML="Hello"+name+"Your form submitted"
+        })
+
+      </script>
+</body>
+</html>

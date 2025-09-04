@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .home-hover{
+            display: flex;
+            gap: 50px;
+        }
+        .home-hover li{
+            list-style: none;
+            display: flex;
+            padding-bottom: 5px;
+            position: relative;
+
+            
+        }
+        .home-hover li::after{
+            content: "";
+            left: 0;
+            width: 0;
+            bottom: -5px;
+            height: 2px;
+            background:red;
+            position: absolute;
+            transition: width  0.3s ease;
+            content: "";
+      
+    }
+
+        
+        .home-hover li:hover::after{
+            width: 100%;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="home-hover">
+    <li>home</li>
+    <li>about</li>
+    <li>project</li>
+
+    </div>
+</body>
+</html>

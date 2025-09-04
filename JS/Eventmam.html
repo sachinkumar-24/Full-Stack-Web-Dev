@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class and objects</title>
+</head>
+
+
+<body>
+    
+    <button id="clickbtn">Click me</button>
+    <div id="colorbox" style="background-color: red; width: 100px; height: 100px;">
+    </div>
+
+    <input type="text" id="keyboard" placeholder="type somehting" >
+    <form id="myform">
+
+        <input type="text" id="nameInput" placeholder="Type your name">
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <p id="output"></p>
+
+    <script>
+//these are the events , please try all-
+// mouseover, click, dblclick, load,blur, mouseout, keydown,keyup, input, chnage, focus, submit
+
+        //click event
+        document.getElementById('clickbtn').addEventListener('click',function(){
+            alert("Button clicked");
+        })
+
+        //mouseover
+         document.getElementById('colorbox').addEventListener('mouseover',function(){
+            this.style.backgroundColor="green";
+        });
+        //keydown
+        document.getElementById('keyboard').addEventListener('keydown',function(e){
+            document.getElementById('output').innerHTML="you pressed "+"  "+e.key;
+        });
+
+        //submit
+        document.getElementById("myform").addEventListener('submit',function(e){
+            e.preventDefault();
+            
+        const name= document.getElementById('nameInput').value;
+        document.getElementById('output').innerHTML="Hello"+name+ "your form submitted";
+       });
+
+    </script>
+</body>
+</html>

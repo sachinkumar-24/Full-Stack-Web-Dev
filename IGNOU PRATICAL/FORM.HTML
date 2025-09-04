@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form name="myform">
+    <dl>
+    <dt> NAME   <input type="text" name="" id="name"> <br> <br></dt> 
+    <dt>  ID NO. <input type="text" name="" id="idno"><br><br></dt>
+    <dt> Email   <input type="email" name="" id="email"><br><br></dt>
+    PROGRAMME CODE <select id="program" name="program">
+        <option>Select</option>
+        <option value="CS101">CS101</option>
+        <option value="IT202">IT202</option>
+        <option value="BCA">BCA</option>
+      </select> <br><br>
+    COURSE <SELect>
+        <option value="">select</option>
+        <OPTion>BCA</OPTion>
+        <OPTion>MCA</OPTion>
+    </SELect> <br> <br>
+    PAYMENT MODE   <span style="margin-left: 20px;">CREDIT CARD <input type="radio" name="pay" id=""> Debit Card <input type="radio" name="pay" id=""></span>
+    <br><br>
+    <input type="Reset" name="" id="">
+    <button id="upload">Upload</button>
+       
+    
+   </dl>
+   </form>
+
+
+   <script>
+      document.getElementById("upload") .onclick =function(){
+     let name= document.getElementById("name").value
+    let idno= document.getElementById("idno").value
+    let email= document.getElementById("email").value
+    console.log(name)
+    console.log(idno)
+    console.log(email)
+    if (name === ""){
+        alert("fill out");
+        return false;
+    }
+
+    if (idno === ""){
+        alert("fill out");
+        return false;
+    }
+
+    if (email === ""){
+        alert("fill out");
+        return false;
+    }
+  return true;
+   }
+
+   </script>
+
+</body>
+</html>
