@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container{
+            box-shadow: 2px 2px 4px 4px gray;
+            width: 250px;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            flex-direction: column;
+        }
+        button{
+            width: 150px;
+            background-color: yellow;
+            color: black;
+            border: none;
+            font-weight: bold;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button id="randomNumber">Generate Random Variable</button>
+        <h2 id="output"></h2>
+    </div>
+    <script>
+        document.getElementById("randomNumber").onclick =function(){
+           let randomNum =Math.floor(Math.random()*1121)+1000
+           document.getElementById("output").textContent =randomNum
+        }
+    </script>
+</body>
+</html>

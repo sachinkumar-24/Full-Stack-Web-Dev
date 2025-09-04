@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        // Functions are reusable block of code that can be used for specific task , functions are executed when it is called or invoked..
+
+        // 1. Function Declration/ Normal Function
+
+        function Greetings() {
+            console.log('Hello Dear Goood After Noon')
+        }
+        Greetings()
+
+        function Hello(wish, name) {
+            console.log(wish, name)
+        }
+        Hello('Good Morning', 'Dear John')
+        Hello('Good After Noon', 'Dear RK')
+        Hello('Good Evening', 'Dear Johnson')
+
+
+        //2. Function Expression / Anonymous Function
+
+        const anonymous = function (wish) {
+            console.log('Im Anonymous Function', wish)
+        }
+        anonymous('Dear JS')
+
+
+        // 3. Arrow Function
+
+        const name=(names,email)=>console.log('Hello World',names,email)
+        name('John Doe','john@gmail.com')
+
+    </script>
+</body>
+
+</html>

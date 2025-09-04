@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let clear =   setTimeout(() => {
+            console.log('This is SetTimeOut Function..')
+        },5000);
+
+        clearTimeout(clear)
+
+
+        function Greetings(wish,name)
+        {
+            console.log(${wish}. ${name})
+        }
+
+       let clear2 = setTimeout(Greetings,5000,'Good Morning','Dear Sunny')
+
+        clearTimeout(clear2)
+
+        
+        // SetInterval
+
+        let clear3 = setInterval(() => {
+            console.log('Hello World')
+        },3000);
+
+        clearInterval(clear3)
+
+
+        function Addition(a,b,c)
+        {
+            console.log(a+b+c)
+        }
+        setInterval(Addition,5000,10,20,30)
+
+
+
+        function Even(number)
+        {
+            if(number%2==0)
+            {
+                console.log('Number is Even..')
+            }
+        }
+
+       let clear4 = setInterval(Even,6000,8)
+       clearInterval(clear4)
+
+
+
+    //   Callback Function is a function which is passed inside the other function as an arugument is known as Call back Function
+
+
+    function Greet(callback)
+    {
+        // console.log(callback)
+        callback()
+        console.log('It is a Greet Function...')
+    }
+
+    function wait()
+    {
+        console.log('I will wait untill Greet Executes..')
+    }
+
+    Greet(wait)
+
+
+  
+
+    function Task(taskName,callback)
+    {
+        
+        console.log(taskName)
+        callback()
+    }
+
+    function performTask()
+    {
+        console.log('Task is to going to complete...')
+    }
+
+    Task('Learning JavaScript',performTask)
+
+
+
+    </script>
+</body>
+</html>

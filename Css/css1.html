@@ -1,0 +1,64 @@
+Card.jsx:-
+------------
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card{
+            width: 350px;
+            margin: auto;
+            box-shadow: 5px 5px 10px 5px gray ;
+            padding:10px;
+            border-radius: 10px;
+            /* solid dotted dashed double */
+        }
+        .card-body{
+            text-align: center;
+            margin-top: 10px;
+        }
+        .card-body span{
+            color: goldenrod;
+        }
+        .card-footer{
+            text-align: center;
+        }
+        button{
+            width: 90%;
+            background-color: green;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            color: white;
+            font-family: inherit;
+        }
+        img{
+            border: 1px solid black;
+            /* box-shadow: 2px 2px 5px 2px gray; */
+        }
+       
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <img width="350" src="https://i5.walmartimages.com/asr/f02e247b-12d6-4ed7-a5fa-45fcdec6bdf1.d4801b402256f77ff1b0326b60cab241.jpeg" alt="">
+        </div>
+        <div class="card-body">
+            <span class="bi bi-star-fill"></span>
+            <span class="bi bi-star-fill"></span>
+            <span class="bi bi-star-fill"></span>
+            <span class="bi bi-star-fill"></span>
+            <span class="bi bi-star-half"></span>
+            <h1>&#8377; 19,999 off <del>2000</del></h1>
+            <p>Nike Comfortable shoes for Runing and Walking</p>
+        </div>
+        <div class="card-footer">
+            <button><span class="bi bi-cart4"></span>Add To Cart</button>
+        </div>
+    </div>
+</body>
+</html>

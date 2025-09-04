@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-image: url(https://www.hanumanttechnology.com/HanumantAdmin/SliderImage/Website%20Designing%20Training.jpg);
+            height: 350px;
+            width: 350px;
+            background-size: 100% 100%; 
+            color: white;
+            position: relative;
+        }
+        .card-inner{
+            height: 320px;
+            width: 320px;
+            position: absolute;
+            top: 4%;
+            left: 4%;
+            background-color: navy;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            color: white;   
+            background: rgba(17, 41, 88,0.9);
+            border-radius: 10px;
+            transform: rotateY(90deg);
+            transition: all 0.5s ease-in;
+        }
+        h2{
+            position: absolute;
+            bottom: -5.5%;
+            margin-left: 30px;
+        }
+        .container:hover .card-inner{
+            transform: rotateY(0deg);
+        }
+        .container:hover h2{
+            font-size: 0px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card-inner">
+            <h1>Website Designing <br> Course & Training</h1>
+            <h4>Read More</h4>
+        </div>
+
+        <h2>Website Designing Training</h2>
+    </div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+        display: grid;
+       
+        /* box-shadow: 2px 2px 5px 3px gray; */
+        row-gap: 20px;
+        grid-template-rows: 70px 300px;
+        border: none;
+    }
+    .box{
+        box-shadow: 2px 2px 5px 2px green ;
+        padding: 10px;
+         border-radius: 10px; 
+    }
+    .about{
+          display: grid;
+          grid-template-columns: 49% 49%;
+          column-gap: 20px;
+          grid-template-rows: 350px;
+           
+
+
+    }
+    .image{
+        display: grid;
+        grid-template-columns: 32% 32% 32%;
+        grid-template-rows: 300px 300px 300px 300px;
+        column-gap: 30px;
+        row-gap: 40px;
+        
+    }
+    .contact{
+        display:grid;
+        grid-template-rows: 270px;
+    }
+    .service{
+       display: grid;
+       grid-template-columns: 25% 25% 25%;
+       justify-content: center;
+       column-gap: 30px;
+       grid-template-rows: 250px 250px;
+       row-gap: 40px;
+       
+    }
+
+       
+    </style>
+    
+</head>
+<body>
+    <div class="container">
+       <div class="box">header</div>
+       <div class="box"> main</div>
+         <div class="about">
+           <div class="box">about1</div>
+           <div class="box">about2</div>
+       </div>
+         <div class="image">
+
+       <div class="box">image1</div>
+       <div class="box"> image2</div>
+       <div class="box"> image3</div> 
+       <div class="box"> image4</div> 
+       <div class="box"> image5</div> 
+       <div class="box"> image6</div> 
+       <div class="box"> image7</div> 
+       <div class="box"> image8</div> 
+       <div class="box"> image9</div> 
+       <div class="box"> image10</div> 
+       <div class="box"> image11</div> 
+       <div class="box"> image12</div> 
+
+       </div>
+       <!-- contact -->
+       <div class="contact">
+        <div class="box">contact</div>
+
+       </div>
+       <div class="service">
+        <div class="box">service1</div>
+        <div class="box">service2</div>
+        <div class="box">service3</div>
+        <div class="box">service4</div>
+        <div class="box">service5</div>
+        <div class="box">service6</div>
+       </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        body{
+            /* display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; */
+        }
+      .container {
+        box-shadow: 2px 2px 4px 4px gray;
+        width: 250px;
+        padding: 20px;
+        border-radius: 10px;
+      }
+      input {
+        height: 30px;
+        width: 200px;
+        border: 2px solid;
+        border-radius: 10px;
+      }
+      button {
+        width: 100px;
+        margin-top: 20px;
+        height: 30px;
+        background-color: yellow;
+        border: none;
+        border-radius: 10px;
+        color: black;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Enter the Number 1</h2>
+      <input
+        type="text"
+        name=""
+        id="number1"
+        placeholder="Enter first Number"
+      />
+      <h2>Enter the Number 2</h2>
+      <input
+        type="text"
+        name=""
+        id="number2"
+        placeholder="Enter second Number"
+      />
+      <button id="addition">Addition</button>
+      <button id="sub">substraction</button>
+      <button id="multiply">Multiply</button>
+      <button id="divide">Divide</button>
+      <h3 id="update">The Result is:</h3>
+    </div>
+    <script>
+      // Addition
+      document.getElementById("addition").onclick = function () {
+        let a = parseInt(document.getElementById("number1").value);
+        let b =parseInt(document.getElementById("number2").value);
+         let sum = a + b;
+    
+
+        document.getElementById("update").textContent = "The Result is:" + sum;
+      };
+      // substraction
+      document.getElementById("substraction").onclick = function () {
+        let a = parseInt(document.getElementById("number1").value);
+        let b =parseInt(document.getElementById("number2").value);
+         let sub = a - b;
+    
+
+        document.getElementById("update").textContent = "The Result is:" + sub;
+      };
+
+    </script>
+  </body>
+</html>

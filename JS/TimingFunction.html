@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+
+// 1.
+    //    let clear = setTimeout(()=>{
+    //         console.log("this is a Timeout Function..")
+    //     },5000);
+    //     clearTimeout(clear)
+
+
+
+
+
+        // 2. set timeout
+        // function greetings(wish,name){
+        //   console.log(${wish}.${name})
+        // }
+        // setTimeout(greetings,1000,'Good Morning','Dear Ravi')
+        // // clearTimeout(clear2)
+
+
+    //      function Greetings(wish,name)
+    //     {
+    //         console.log(${wish}. ${name})
+    //     }
+
+    //    let clear2 = setTimeout(Greetings,5000,'Good Morning','Dear Sunny')
+
+    //     clearTimeout(clear2)
+
+
+
+        // 3. Set Interval
+
+          
+      let clear3= setInterval(() => {
+        console.log('Hello World')
+       }, 2000);
+       clearInterval(clear3)
+
+
+
+    //    4. Addition
+
+    function Addition(a,b,c)
+    {
+        console.log(a+b+c)
+    }
+    setInterval(Addition,3000,20,30,40)
+
+
+
+//   even number
+
+    function even(number)
+    {
+        if(number%2==0)
+    {
+        console.log('Number is even')
+    }
+    }
+   let clear4= setInterval(even,5000,16)
+    clearInterval(clear4)
+
+
+
+    //   Callback Function is a function which is passed inside the other function as an arugument is known as Call back Function
+
+
+
+       function greet( callback)
+       {
+        // console.log(callback)
+        callback()
+        console.log("It is a Greet Function..")
+       }
+       function wait(){
+        console.log("I will wait until greet execute..")
+       }
+    greet(wait)
+          
+       
+
+    // 6.
+
+    function Task(taskName,callback)
+    {
+        
+        console.log(taskName)
+        callback()
+    }
+
+    function performTask()
+    {
+        console.log('Task is to going to complete...')
+    }
+
+    Task('Learning JavaScript',performTask)
+
+
+    </script>
+</body>
+</html>

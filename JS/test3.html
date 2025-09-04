@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 500px;
+            box-shadow: 0 0 10px 5px gray;
+            padding: 18px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 5px 0px;
+            margin-bottom: 10px;
+        }
+
+        select {
+            width: 100%;
+            padding: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 10px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+        h3{
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Temperature Converter</h2>
+        <label for="">Enter the Temperature</label>
+        <input type="number" name="" id="temperature" placeholder="Enter temperature">
+
+        <label for="">Select Coversion</label>
+        <select name="" id="conversionType">
+            <option value="">Select Conversion</option>
+            <option value="cTOf">Celcius To Farenhite</option>
+            <option value="fTOc">Farenhite To Celcius</option>
+        </select>
+
+        <button id="convert">Convert</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+
+    <script>
+
+        document.getElementById("convert").onclick = function () {
+            let temperature = document.getElementById("temperature").value
+            let conversion = document.getElementById("conversionType").value
+            console.log(conversion)
+            let result = document.getElementById("result")
+
+            if (!temperature || !conversion) {
+                alert('All fields Required..')
+            }
+
+            if (conversion === 'cTOf') {
+                let Farenhite = (temperature * 9 / 5) + 32
+                result.textContent = temperature+'°C is Equal To ' +Farenhite + '°F'
+                result.style.color = 'green'
+            }
+            else if(conversion === 'fTOc'){
+                let Celcius = (temperature-32)*5/9
+                result.textContent = temperature+'°F is Equal To ' +Celcius + '°C'
+                result.style.color ='red'
+            }
+            else{
+                alert('Invalid Conversion...')
+            }
+        }
+    </script>
+</body>
+
+</html>

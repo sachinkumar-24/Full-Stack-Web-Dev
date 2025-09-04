@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+</head>
+
+<body>
+
+    <script>
+
+
+
+      //Spread is a parameter which is used to spread the values into multiple formal paramters
+
+    //   It is also used to copying ,combining,adding elements into the array or object 
+
+        let arr1 = [10,40,60,70,80]
+
+        console.log(...arr1)
+
+
+
+        // Copying an Array
+
+        let arr2 = [...arr1]
+
+        
+
+        const arr3 = [100,120,140]
+
+        const arr4 = [160,180,200]
+
+
+
+        // Combining An Array
+
+        const combine = [...arr3,...arr4]
+
+        console.log(combine)
+
+
+
+
+
+        // Adding Elements to An Array
+
+
+
+        const arr5 = [200,300,400]
+
+        const arr6 = [500,600,700]
+
+
+
+        const add = [0,5,...arr5,...arr6,10,20]
+
+        console.log(add)
+
+
+
+
+
+        // Objects
+
+
+
+        const obj = {
+
+            name:'Palash',
+
+            email:'palash@gmail.com',
+
+            qualification:'Mern Stack Intern'
+
+        }
+
+        const obj2 = {...obj}
+
+        console.log(obj2)
+
+
+
+
+
+        const prod1 = {
+
+            name:'Laptop',
+
+            price:50000,
+
+            brand:'DELL'
+
+        }
+
+
+
+        const prod2 = {
+
+            names:'Pen Drive',
+
+            prices:5600,
+
+            brands:'Sandisk'
+
+        }
+
+
+
+        const combineObj = {...prod1,...prod2}
+
+
+
+        console.log(combineObj)
+
+
+
+       const assign =   [...arr1,prod1]
+
+       const assignment =  {arr1,prod1}
+
+       console.log(assignment)
+
+       
+
+       console.log(assign)
+
+
+
+       const a1 = ['Apple','Banana']
+
+       const a2 = ['Papaya','Orange']
+
+       const a3 =  a1.concat(a2)
+
+       console.log(a3)
+
+
+
+
+
+    //    Rest
+
+
+
+    function Rest(...fruit)
+
+    {
+
+        console.log(fruit)
+
+    }
+
+
+
+    const f1 = 'Apple'
+
+    const f2 = 'Banana'
+
+    const f3 = 'Kiwi'
+
+    const f4 = 'Avacado'
+
+    const f5 = 'Mango'
+
+
+
+    Rest(f1,f2,f3,f4,f5)
+
+
+
+    const spread = [10,20,30,40,50,60]
+
+    console.log(...spread)
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>
+
+</html>

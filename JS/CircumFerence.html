@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            box-shadow: 2px 2px 4px 3px gray;
+            width: 300px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Calculate Circumference of circle</h1>
+        <h3 >Enter the Radius</h3>
+         <input type="text" name="" id="radius" placeholder="Enter Radius" >
+         <button id="Calculate">Calculate</button>
+        <h2 id="update">Circum ference</h2>
+
+    </div>
+    <script>
+       document.getElementById("Calculate").onclick =function(){
+       let radius= document.getElementById("radius").value
+       let circumference = 2*3.14*radius
+       document.getElementById("update").textContent =circumference
+
+          
+
+
+       }
+    </script>
+</body>
+</html>

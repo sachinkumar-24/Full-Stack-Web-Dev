@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: black;
+        }
+        .container{
+            width: 300px;
+            padding: 10px;
+            height: 140px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px 2px white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #time{
+            color: white;
+            font-size: 60px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 id="time">00:00:00</h1>
+    </div>
+
+
+    <script>
+        function UpdateClock()
+        {
+            const time = document.getElementById("time")
+            const d = new Date();
+            
+            const hours =  d.getHours()
+            const minutes = d.getMinutes()
+            const seconds = d.getSeconds().toString().padStart(2,0)
+
+            time.textContent = ${hours}:${minutes}:${seconds}
+
+            
+        }
+        setInterval(UpdateClock,1000)
+    </script>
+</body>
+</html>

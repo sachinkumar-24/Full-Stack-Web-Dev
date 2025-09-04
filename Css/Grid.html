@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: 50px 70px 100px 150px;
+            grid-template-rows: 30px 50px 70px;
+            row-gap: 70px;
+            column-gap: 30px;
+            /* justify-content: space-around; */
+            /* justify-content: space-between; */
+            justify-content: space-evenly;
+
+ 
+         }
+         .box{
+            /* padding: 10px; */
+            box-shadow: 2px 2px 5px 3px greenyellow;
+         }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    <div class="box">4</div>
+    <div class="box">5</div>
+    <div class="box">6</div>
+    <div class="box">7</div>
+    <div class="box">8</div>
+    <div class="box" style="grid-column: span 4;">9</div>
+
+
+    </div>
+</body>
+</html>

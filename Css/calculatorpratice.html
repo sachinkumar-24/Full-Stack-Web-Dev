@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .calculator{
+
+            box-shadow: 2px 2px 5px 3px gray;
+            width: 350px;
+            height: 310px;
+            padding: 20px;
+            border-radius: 10px;
+        } 
+        .btn-container{
+            display: grid;
+            /* grid-template-columns: 100px 100px 100px 100px; */
+            grid-template-columns: repeat(4,1fr); 
+        }
+        input{
+            width: 95%;
+            height: 35px;
+            border-radius: 10px;
+            margin-left: 5px;
+            border: 2px solid rgb(120, 117, 117);
+            text-align: end;
+            font-weight: bold;
+            font-size: 20px;
+            color: black;
+        
+        }
+        button{
+            padding: 10px;
+            margin: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            box-shadow: 2px 2px 5px 2px gray;
+            border: none;
+            border-radius: 10px;
+        }
+        .specialbtn{
+            color:red;
+            border: none;
+            background-color:yellow ;
+                }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+    <input type="text" name="" id="">
+    <div class="btn-container">
+        <button>9</button>
+        <button>8</button>
+        <button>7</button>
+        <button class="specialbtn">+</button>
+
+
+        <button>6</button>
+        <button>5</button>
+        <button>4</button>
+        <button class="specialbtn">-</button>
+
+        <button>3</button>
+        <button>2</button>
+        <button>1</button>
+        <button class="specialbtn">*</button>
+
+        <button>0</button>
+        <button class="specialbtn">.</button>
+        <button class="specialbtn">/</button>
+        <button class="specialbtn">%</button>
+
+        <button  style=" grid-column: span 4;">=</button>
+
+    </div>
+    </div>
+</body>
+</html>

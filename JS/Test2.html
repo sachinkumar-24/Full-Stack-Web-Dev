@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+
+    // <!--  1.Check if the number is Greater than 100? -->
+
+      let num = prompt("Enter the number");
+      if (num > 100) {
+        alert("number is Greater");
+      }
+
+      //   Check that two number or Equal?
+      let x = prompt("Enter a fisrt no");
+      let y = prompt("Enter a second no");
+      if ((x == y)) {
+        alert("Number are Equal");
+      }
+      else{
+        alert("not Equal")
+      }
+
+      //3. Print grade A if marks>90,b if marks>75 ,C if marks>60 ,,D if marks>40 ,Fail if marks <28
+
+
+     let num1= prompt("Enter a Number")
+     if(num1>=90){
+        alert("Grade A")
+     }
+        else if(num1>=75){
+        alert("Grade b")
+        }
+      else if(num1>=50){
+        alert("Grade C")
+      }
+        else if(num1>=30){
+        alert("Grade D")
+        }
+        else{
+            alert("Fail")
+        }
+
+
+        // 4.check if Username & Password matches then login successful login otherwise invalid credentials?
+
+
+        let username =prompt("Enter the UserName")
+        if(username==='John'){
+          let Password=prompt("Enter the Password")
+            if(Password==='12345'){
+              alert("Login Successful")
+          }
+          else{
+            alert('Invalid Password')
+          }
+        }
+        else{
+          alert('Invalid  Credentials')
+        }
+
+
+
+
+        // 5.Find Largest among three number?
+        let a=50
+        let b=30
+        let c=90
+        if(a>b && a>c){
+            alert(" A is greater  ")
+        }
+          else if(b>a && b>c){
+           alert('B is Greater')
+        }
+        else {
+            alert('C is Greater')
+        }
+
+          // 2nd method 
+
+
+            let a = prompt("Enter the Number A")
+        let b = prompt("Enter the Number B")
+        let c = prompt("Enter the Number C")
+
+        if (a > b && a > c) {
+            alert('A is Greater')
+        }
+        else if (b > a && b > c) {
+            alert('B is Greater')
+        }
+        else {
+            alert('C is Greater')
+        }
+          
+
+          // 6. Check even odd if postitve
+
+
+          let number= prompt("Enter the Number")
+          if(number>0){
+            if (number %2==0){
+              alert("Number is Even")
+            }
+            else{
+              alert("Number is Odd")
+            }
+          }
+          else{
+            alert("Number is Negative")
+          }
+           
+
+
+          // 7.Check the Season
+
+          let Month=prompt("Enter the Month")
+          if(Month>=3 && Month <=5){
+            alert("Welcome the spring Season")
+          }
+          else if(Month>=6 && Month<=8){
+            alert("Welcome the Summer Season")
+          }
+
+           else if (month >= 9 && month <= 11) {
+            alert("Welcome to Autumn Season")
+        }
+        else {
+            alert("Welcome to Winter Season")
+        }
+
+    
+     
+    </script>
+  </body>
+</html>

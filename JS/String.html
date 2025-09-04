@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let str = "Hello, dear, JavaScript World !! ";
+      console.log(str);
+      //    1. Lenth() : Find the Lenth of the String
+      let Length = str.length;
+      console.log(length);
+
+      // 2. CharAt() : Find the possitin of the character with index
+      let char = str.charAt(13);
+      console.log(char);
+
+      // 3. toUpperCase() :
+      console.log(str.toUpperCase());
+
+      //  4. toLowerCase():
+      console.log(str.toLowerCase());
+
+      // 5. Indexof(): Return the occurance of index of first string
+      console.log(str.indexOf("hello"))
+
+    //   6. LastIndexof(): Return the index of last occurance of string 
+       
+      console.log(str.lastIndexOf('world'))
+
+    //   7. Slice(StartIndex, EndIndex):- Extract the part of String..
+     console.log(str.slice(8))
+
+    //  8. Substring(StartIndex, EndIndex):- Extract the part of string..
+    console.log(str.substring(6,10))
+
+    // 9.replace
+      console.log(str.replace('Hello', 'hii'))
+
+    //   10. Repeat()
+    console.log(str.repeat(3))
+
+    
+   //11. split() :- It converts the String into array
+        console.log(str.split('o'))
+
+   // 12. trim(): removes extra spaces
+        console.log(str.trim())
+
+     //  13.startsWith() :- It checks that string is starting with that particular character
+        console.log(str.startsWith("Hello"))
+
+   //14. endsWith() :- It checks that string is ending with that particular character
+        console.log(str.endsWith("!!"))
+
+
+
+  //15. includes() :- It checks that part of string is avaialbe or not
+        console.log(str.includes('John'))
+  
+
+    </script>
+  </body>
+</html>

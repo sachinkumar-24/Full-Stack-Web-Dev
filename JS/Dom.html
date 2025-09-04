@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="wel">Welcome to club</h1>
+    <h2 class="head">I am Heading 2</h2>
+    <h3 class="head">I am Heading 3</h3>
+
+
+    <p class="head">I am First Paragragh</p>
+    <p>I am second paragraph </p>
+    <p> I am Third Paragraph</p>
+
+
+    <script>
+        //  console.log(document)
+
+        // 1. document.getElementById()
+
+     const wel=   document.getElementById("wel")
+     wel.textContent='I am Sachin kumar'
+     wel.style.color='red'
+     wel.style.backgroundColor='yellow'
+     wel.style.fontSize='60px'
+    wel.innerHTML =` <h2 style="color:yellow;background-color:green;">Welcome to Hanumant Technology</h2>`
+    
+
+    // 2. document.getElementByClassName()
+
+   const head= document.getElementsByClassName("head")
+
+ 
+
+   for(const value of head)
+   {
+    value.style.color='red'
+   }
+
+   head[0].style.color='green'
+   head[1].style.color='yellow'
+   head[1].textContent='I am not Heading 2'
+   head[2].innerHTML = `<h1 style="background-color:purple;">I am Paragraph</h1>`
+   
+
+
+
+//    3.document.getElementByTagsName()
+
+    const para= document.getElementsByTagName('p')
+    for(const value of para)
+   {
+    value.style.color='blue'
+   }
+   para[2].style.color='yellow'
+
+   
+//    4.document.querySelector()
+
+    const query1= document.querySelector('.head')
+    console.log(query1)
+    query1.innerHTML='it is a like a very easy'
+
+
+    // 5.document.querySelectorAll()
+
+   const all= document.querySelectorAll('.head')
+   for(const value of all)
+   {
+        value.innerHTML = `<h1 style="color:brown;">Hello Dear</h1>`
+    
+   }
+
+
+
+    </script>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: black;
+          
+        }
+        .watch{
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: yellow;
+            /* background: radial-gradient(rgb(232, 16, 16)); */
+          /* background: linear-gradient(120deg,rgb(57, 73, 4),rgb(76, 3, 3));;
+           */
+            font-weight: bold;
+            position: relative;
+            /* box-shadow: 4px 2px 5px 2px aqua; */
+            /* border-radius: 2px 2px 5px 2px red; */
+           border: 2px solid red;            
+           /* box-shadow: 2px 2px 15px 2px white; */
+           
+        }
+        .center{
+            width: 10px;
+            height: 10px;
+            background-color: rgb(16, 16, 16);
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 49%; 
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            transform: translate(-50% -50%);
+        }
+        .hour{
+            width: 70px;
+            height: 3px;
+            background-color: black;
+            position: absolute;
+            top: 51%;
+            left: 50%;
+            animation: hour 20s linear infinite;
+            transform-origin: 0%;
+        }
+        .Minute{
+            width: 100px;
+            height: 3px;
+            background-color: rgb(10, 10, 10);
+            position: absolute;
+            top: 51%;
+            left: 50%;
+            animation: minute 10s linear infinite;
+            transform-origin: 0%;
+
+        }
+        .Second{
+            width: 130px;
+            height: 3px;
+            background-color: rgb(9, 9, 9);
+            position: absolute;
+            top: 51%;
+            left: 50%;
+            animation: second 8s linear infinite;
+            transform-origin: 0%;
+        }
+
+        @keyframes hour {
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes second {
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+        @keyframes minute{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+        .tweleve{
+            /* color: rgb(148, 12, 12); */
+              color: black;
+            font-size: 35px;
+             position: absolute; 
+            top: 5%;
+            left: 44%;
+        }
+        .six{
+             color:  black;
+            font-size: 35px;
+             position: absolute; 
+            top: 81%;
+            left: 47.5%;
+        }
+        .three{
+            color:black;
+            font-size: 35px;
+             position: absolute; 
+            top:45%;
+            left: 86%;
+        }
+        .nine{ color:black;
+            font-size: 35px;
+             position: absolute; 
+            top:45%;
+            left: 10%;
+        }
+    .one{
+         color: black;
+            font-size: 35px;
+             position: absolute; 
+            top:12%;
+            left: 70%;
+    }
+    .two{
+      color: black;;
+            font-size: 35px;
+             position: absolute; 
+            top:28%;
+            left: 83%;  
+    }
+    .four{
+        color:  black;;
+            font-size: 35px;
+             position: absolute; 
+            top:65%;
+            left: 80%;
+    }
+    .five{
+        color: black;;
+            font-size: 35px;
+             position: absolute; 
+            top:78%;
+            left: 67%;
+    }
+    .eleven{
+        color:  black;
+            font-size: 35px;
+             position: absolute; 
+            top:12%;
+            left:20%;
+    }
+.ten{
+      color:  black;
+            font-size: 35px;
+             position: absolute; 
+            top:28%;
+            left: 8.5%;
+}
+.seven{
+    color: black;
+            font-size: 35px;
+             position: absolute; 
+            top:78%;
+            left: 28%;
+}
+.eight{
+    color:  black;
+            font-size: 35px;
+             position: absolute; 
+            top:64%;
+            left: 14%;
+}
+        
+
+    </style>
+</head>
+<body>
+    <div class="watch">
+        <span class="tweleve">12</span>
+        <span class="six">6</span>
+        <span class="three">3</span>
+        <span class="nine">9</span>
+        <span class="one">1</span>
+        <span class="two">2</span>
+        <span class="four">4</span>
+        <span class="five">5</span>
+        <span class="eleven">11</span>
+        <span class="ten">10</span>
+        <span class="eight">8</span>
+        <span class="seven">7</span>
+        <div class="center"></div>
+        <div class="hour"></div>
+
+        <div class="Minute"></div>
+        <div class="Second"></div>
+
+    </div>
+</body>
+</html>

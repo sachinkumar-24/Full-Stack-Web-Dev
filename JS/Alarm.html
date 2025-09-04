@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .container {
+        width: 580px;
+        height: 350px;
+        border: 2px solid black;
+        display: flex;
+        padding: 30px;
+
+        /* justify-content: center; */
+            align-items: center;
+
+        box-shadow: 0px 0px 40px 2px white;
+        color: white;
+        border-radius: 20px;
+            flex-direction: column;
+
+      }
+      .clock-container {
+        background-color: rgb(167, 23, 23);     
+        width: 60%;
+        text-align: center;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 30px;
+        /* margin-bottom: -120px; */
+        
+      }
+      .clock-Container h1 {
+        font-size: 45px;
+        margin-bottom: 20px;
+      }
+      #clock{
+        margin-top: 0px;
+        box-shadow: 0 0 5px 2px white;
+        padding: 10px;
+        width: 250px;
+        text-align: center;
+      }
+      input{
+        width: 25%;
+        flex-direction: column;
+        padding: 15px;
+            border-radius: 10px;
+            border: none;
+
+      }
+      .buttons{
+         width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+            gap: 20px;
+            margin-bottom: 20px;
+
+      }
+     
+      button{
+        width: 30%;
+       font-weight: bold;
+        padding: 15px;
+         background-color: green;
+            color: white;
+            border: none;
+            border-radius: 10px;
+      }
+        
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Alarm Clock <i class="bi bi-alarm"></i></h1>
+      <br />
+
+      <div class="clock-Container">
+        <h1 id="clock">00:00:00</h1>
+      </div>
+
+      <label for="">Alarm Time</label>
+      <input type="time" name="" id="alarmTime">
+        
+            <p id="output"></p>
+
+
+       <div class="buttons">
+                <button onclick="setAlarm()">Set Alarm</button>
+                <button onclick="stopAlarm()">Stop Alarm</button>
+            </div>
+
+            <audio src="Audio.html/under-hip-hop-276853.mp3" id="audio"></audio>
+      
+    </div>
+    <script>
+      const clock=document.getElementById("clock")
+      const alarm=document.getElementById("alarmTime")
+      const output=document.getElementById("output")
+        const audio = document.getElementById("audio")
+
+      
+      function UpdateClock()
+      {
+         const d = new Date()
+            const hours =  d.getHours().toString().padStart(2,0)
+            const minutes = d.getMinutes().toString().padStart(2,0)
+            const seconds = d.getSeconds().toString().padStart(2,0)
+            clock.textContent = `${hours}:${minutes}:${seconds}`
+              if(`${hours}:${minutes}` === alarmTime){
+            
+                // output.innerHTML = "Alarm is Ringing"
+                output.innerHTML = `<h2>Alarm is Ringing.. <span class="bi bi-alarm"></span></h2>`
+
+
+                
+                audio.play()
+           
+
+              }
+
+      }
+        setInterval(UpdateClock,1000)
+        let alarmTime;
+          function setAlarm(){
+          alarmTime = alarm.value
+         if(alarmTime){
+                // output.innerHTML = "Alarm is Set For: ${alarmTime}"
+                output.innerHTML = `<h3>Alarm is Set For: ${alarmTime}</h3>`
+
+            
+         }
+        }
+        
+        function stopAlarm()
+        {
+               
+          // output.innerHTML ="Alarm is Stopped : `${alarmTime}`"
+            output.innerHTML = `<h2>Alarm is Stopped <span class="bi bi-alarm"></span></h2>`
+               
+          audio.pause()
+                alarmTime = null
+
+        }
+
+
+    </script>
+  </body>
+</html>

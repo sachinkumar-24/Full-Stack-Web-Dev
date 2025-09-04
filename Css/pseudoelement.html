@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1::after{
+            content: xyz;
+        }
+        .header ul{
+            ::marker{
+                color: red;
+                font-size: 20px;
+            }
+        }
+        li{
+            color: green;
+        }
+        p::selection{
+            background-color: red;
+            color: green;
+        }
+        h1::first-letter{
+            font-size: 70px;
+            color: yellow;
+        }
+        p::first-line{
+            background-color: green;
+            color: aqua;
+        }
+        h4::first-letter{
+            font-size: 60px;
+        }
+        input{
+            width: 50%;
+            font-size: 60px;
+            color: red;
+        }
+        input::placeholder{
+            color: yellow;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+<h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque atque
+         iusto dignissimos autem dolorem corporis cum harum? Quibusdam, ullam aliquid.></h1>
+         <div class="header">
+            <ul>
+                <li>home</li>
+                <li>job</li>
+                <li>Placement</li>
+                <li>Traing</li>
+            </ul>
+
+         </div>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil veniam facere laudantium quasi! Alias, ad.
+    <h4>Lorem ipsum dolor sit amet.</h4>
+    <input type="text" name="" id="" placeholder="enter email">
+</p>
+</body>
+</html>

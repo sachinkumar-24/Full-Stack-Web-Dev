@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <script>
+       // For..in :- It iterates over an index of an Array and keys of an Object and return the values
+           const arr=[10,20,30,40,80,60]
+           for(const index in arr)
+           {
+            console.log(index)
+            console.log(arr[index])
+
+           }
+
+           
+
+        //   object ke through kiya hi
+
+        const obj={
+            name:'Sachin',
+            email:'Sachin@gmail.com',
+            age:21,
+            password:12345
+        }
+        for(const keys in obj){
+            console.log(keys)
+            console.log(obj[keys])
+        }
+
+
+
+        // For..of :-It iterates over the value of an array and characters of String..
+
+        const fruit=['Apple','Banana','Papaya','Mango','Orange',]
+        for(const values of fruit){
+            console.log(values)
+        }
+
+        //  const str="Hello Dear JavaScript World!!"
+        //  for(let i=0;i<str.length;i++){
+        //     console.log(str[i])
+        //  }
+           
+
+        for(const value of str){
+            console.log(value)
+        }
+
+           
+
+
+        //  Destructuring :- It is a process of accessing the values from an array or object by assigning to a third variable is known as Destructuring..
+
+        const arr2=['Jeans','Shirt','Pant','Jacket','HalfShirt']
+        const [a,b,...sachin]=arr2
+        console.log(a)
+        console.log(b)
+        console.log(sachin)
+
+          const obj1 = {
+            prodName:'Laptop',
+            price:56000,
+            brand:'HP',
+            model:'i5 Gen'
+        }
+              const {prodName,price,...objs} = obj1
+        console.log(prodName,price,objs)
+
+
+
+        
+
+
+
+ </script>
+</body>
+</html>

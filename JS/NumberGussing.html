@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let min=1
+        let max=100
+      let randomnum=  Math.floor(Math.random()*(max-min)+1)+min
+      console.log(randomnum)
+      let attemps=0;
+      let running=true;
+      while(true){
+        let GuessNum= parseInt(prompt('Enter the Number Between'+min+'-' +max))
+        if(isNaN(GuessNum)){
+            alert("Enter the only Number Character are not allowed..")
+        }
+        else if(GuessNum<min||GuessNum>max){
+             alert('Enter the only Numbers between 1-100')
+        }
+         else{
+            attemps++;
+            if(GuessNum < randomNum){
+                alert("Too Low!! Try again")
+            }
+            else if(GuessNum > randomNum){
+                alert("Too High!! Try Agaim")
+            }
+           else{
+
+           
+           alert(GuessNum+'Was a correct Number and You took '+attempts+'attempts..')
+             running=false 
+        }
+
+         }
+
+
+      }
+
+    </script>
+</body>
+</html>

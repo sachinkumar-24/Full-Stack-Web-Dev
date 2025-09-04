@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .faq1{
+        width: 60%;
+        background-color: rgb(62, 57, 57);
+        padding: 10px;
+        margin: auto;
+    }
+    .answer1{
+        display: none;
+    }
+    input[type="checkbox"]{
+        display: none;
+    }
+    input[type="checkbox"]:checked ~ .answer1{
+        display: block;
+    }
+</style>
+</head>
+<body>
+    <div class="faq1">
+        <label for="faq1">
+            <h2>What is Netflix ? <span class="bi bi-plus" style="margin-left: 80%;font-size: 30px;"></span></h2>
+        </label>
+        <input type="checkbox" name="" id="faq1">
+        <div class="answer1">
+            <h2>Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime,
+                documentaries and more – on thousands of internet-connected devices.
+                <br><br>
+                You can watch as much as you want, whenever you want, without a single ad – all for one low monthly
+                price. There's always something new to discover, and new TV shows and movies are added every week!
+            </h2>
+        </div>
+        </div>
+</body>
+</html>
